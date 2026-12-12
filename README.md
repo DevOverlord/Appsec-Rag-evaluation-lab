@@ -1,5 +1,6 @@
 # AppSec RAG Evaluation Lab
 
+> **Author:** Devjyoti Raha
 A reproducible evaluation environment for security-focused retrieval-augmented generation (RAG).
 
 ## Mission
